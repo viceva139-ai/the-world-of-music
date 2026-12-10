@@ -1,1 +1,307 @@
 
+/* THE WORLD OF MUSIC - MAIN STYLESHEET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: #111111;
+    color: #f5f1e8;
+    line-height: 1.7;
+}
+
+header {
+    background: #080808;
+    padding: 25px 5%;
+    text-align: center;
+    border-bottom: 2px solid #c5a253;
+}
+
+header h1 {
+    color: #d6b76b;
+    font-size: 2.5rem;
+    letter-spacing: 3px;
+}
+
+header p {
+    color: #cccccc;
+}
+
+nav {
+    background: #1c1c1c;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 15px;
+}
+
+nav a {
+    color: #e1c477;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+}
+
+nav a:hover,
+nav a:focus,
+nav a[aria-current="page"] {
+    background: #c5a253;
+    color: #111111;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+h2 {
+    color: #d6b76b;
+    margin-bottom: 15px;
+    font-size: 2rem;
+}
+
+h3 {
+    color: #e1c477;
+    margin: 15px 0 8px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+    background: linear-gradient(135deg, #252525, #090909);
+    border: 1px solid #c5a253;
+    border-radius: 10px;
+}
+
+.hero h2 {
+    font-size: 2.7rem;
+}
+
+.gold-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #c5a253;
+    color: #111111;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.gold-button:hover,
+.gold-button:focus {
+    background: #f0d58c;
+}
+
+img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+figure {
+    margin: 15px 0;
+}
+
+figcaption {
+    color: #d6b76b;
+    font-size: 0.9rem;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #202020;
+    border: 1px solid #65542f;
+    padding: 18px;
+    border-radius: 9px;
+}
+
+.card img {
+    margin-bottom: 10px;
+}
+
+ul, ol {
+    padding-left: 25px;
+    margin-bottom: 15px;
+}
+
+.music-list {
+    background: #202020;
+    padding: 25px 45px;
+    border-left: 4px solid #c5a253;
+    border-radius: 5px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: #202020;
+}
+
+th, td {
+    padding: 13px;
+    border: 1px solid #76643b;
+    text-align: left;
+}
+
+th {
+    background: #c5a253;
+    color: #111111;
+}
+
+tr:nth-child(even) {
+    background: #292929;
+}
+
+form {
+    background: #202020;
+    padding: 25px;
+    border: 1px solid #c5a253;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    margin: 12px 0 5px;
+    color: #e1c477;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 4px;
+    border: 1px solid #aaa;
+    background: #f5f5f5;
+    color: #111;
+    font: inherit;
+}
+
+textarea {
+    min-height: 130px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #c5a253;
+    color: #111;
+    border: none;
+    border-radius: 5px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover,
+button:focus {
+    background: #f0d58c;
+}
+
+a {
+    color: #e1c477;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #f0d58c;
+    outline-offset: 3px;
+}
+
+.music-animation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    height: 100px;
+    margin: 20px auto;
+}
+
+.music-animation span {
+    width: 12px;
+    height: 35px;
+    background: #c5a253;
+    border-radius: 5px;
+    animation: equalizer 1s ease-in-out infinite alternate;
+}
+
+.music-animation span:nth-child(2) { animation-delay: .2s; }
+.music-animation span:nth-child(3) { animation-delay: .4s; }
+.music-animation span:nth-child(4) { animation-delay: .1s; }
+.music-animation span:nth-child(5) { animation-delay: .3s; }
+
+@keyframes equalizer {
+    from { transform: scaleY(.4); }
+    to { transform: scaleY(1.8); }
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #080808;
+    border-top: 2px solid #c5a253;
+    color: #cccccc;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero h2 {
+        font-size: 2rem;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    table {
+        font-size: .85rem;
+    }
+
+    th, td {
+        padding: 7px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+    }
+}
