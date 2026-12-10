@@ -1,1 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore music genres, instruments, famous artists, music history, and the benefits of music.">
+    <meta name="keywords" content="music, genres, instruments, artists, music history">
+    <meta name="author" content="The World of Music">
+    <title>The World of Music | Home</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
 
+    <header class="site-header">
+      <div class="container header-content">
+        <a class="logo" href="index.html"> The World of music</a>
+        <nav aria-label="Main navigation">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="genres.html">Genres</a>
+          <a href="instruments.html">Instruments</a>
+          <a href="artists.html">Artists</a>
+          <a href="benefits.html">Benefits</a>
+          <a href="history.html">History</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-content">
+          <p class="eyebrow">EXPLORE | DISCOVER | ENJOY</p>
+          <h1>Discover the World of Music</h1>
+          <p>
+            Music brings people together, tells stories, inspires creativity,
+            and connects cultures around the world. Discover the sounds that
+            make music speacial.
+          </p>
+          <a class="button" href="genres.html">Explore Music Genres</a>
+        </div>
+      </section>
+
+      <section class="section container">
+        <h2>Welcome to The World of Music</h2>
+        <p>
+          Music is an important part of everyday life. People enjoy music
+          for entertainment, relaxation, celebration, and self-expression.
+          There are many styles of music, and every style has its own 
+          history, sound, and culture.
+        </p>
+
+        <figure>
+          <img
+            src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=1100&q=80"
+            alt="Singer performing into a microphone on stage">
+          <figcaption>A live music performance brings artists and audiences together.</figcaption>
+      </figure>
+      </section>
+
+      <section class="section dark-section">
+        <div class="container">
+          <h2>Experiencee the Rhythm</h2>
+          <p>Music is more than sound. It is an experience that can move people.</p>
+
+          <div class="equalizer" roel="img"
+            aria-label="Animated colorful equalizer representing musical sound waves">
+            <span></span><span></span><span></span>
+            <span></span><span></span><span></span>
+            <span></span><span></span><span></span>
+          </div>
+          <p class="caption">An animated equalizer represents the rhythm and energy of music.</p>
+        </div>
+      </section>
+
+      <section class="section container">
+        <h2>Explore Our Website</h2>
+        <div class="card-grid">
+          <article class="music-card">
+            <h3>Music Genres</h3>
+            <p>Discovery country, pop, rock jazz, hip-hop, and more</p>
+            <a href="genres.html">Explore music genres</a>
+          </article>
+          <article class="music-card">
+            <h3>Musical Instruments</h3>
+            <p>Learn aout intruments that create different sounds.</p>
+            <a href="instruments.html">Discover instruments</a>
+          </article>
+          <article class="music-card">
+            <h3>Famous Artists</h3>
+            <p>Explore musician who have influenced the music industry.</p>
+            <a href="artists.html">Meet famous artists</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container">
+        <h2>Contact Us</h2>
+        <p>Tell us what kind of music you enjoy!</p>
+
+        <form class="contact-form" action="#" method="get">
+          <label for="visitor-name">Eva</label>
+          <input type="text" id="visitor-name" name="name"
+            placeholder="Enter your name" required>
+
+          <label for="visitor-email">fakeemail@gmail</label>
+          <input type="email" id="visitor-email" name="email"
+            placeholder="Enter your email" required>
+
+          <label for="favorite-music"> Favorite music genre</label>
+          <select id="favorite-music" name="genre">
+            <option>Pop</option>
+            <option>Country</option>
+            <option>Hip-Hop</option>
+            <option>Rock></option>
+            <option>R&B</option>
+            <option>Jazz</option>
+            <option>Classical</option>
+            <option>Other</option>
+          </select>
+
+          <label for="visitor-message">Your message</label>
+          <textarea id="visitor-message" name="message"
+            rows="4" placeholder="Tell us about your favorite music"></textarea>
+
+          <button type="submit" class="button">Submit</button>
+        </form>
+        <p class="caption">This is a demonstration form; It dos not send or store submissions.</p>
+      </section>
+
+      <section class="section container">
+        <h2>Learn More About Music</h2>
+        <p> 
+          Visit the 
+          <a href="https://www.loc.gov/collections/?fa=partof:music+division"
+            target="_blank" rel="noopener noreferrer">
+            Library of Congress music collections
+          </a>
+          to explore music resources and historical collections.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy: 2026 The World of Music. All rights reserved.</p>
+      <a href="index.html">Return to the home page</a>
+    </footer>
+    
+  </body>
+</html>
